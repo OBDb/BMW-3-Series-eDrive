@@ -7,8 +7,8 @@ test_cases:
     EDRIVE_EOT_DME: 33.95
   response: 612F1056244080BFF
 - expected_values:
-    EDRIVE_EOT_DME: 59.65
-  response: 612F1056244080D00
+    EDRIVE_EOT_DME: 34.05
+  response: 612F1056244080C00
 - expected_values:
     EDRIVE_EOT_DME: 85.25
   response: 612F1056244080E00
