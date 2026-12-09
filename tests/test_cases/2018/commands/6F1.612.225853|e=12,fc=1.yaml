@@ -10,6 +10,9 @@ test_cases:
     EDRIVE_IBS_VOLTAGE: 14.294
   response: 612F10562585337D6
 - expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.332
+  response: 612F10562585337FC
+- expected_values:
     EDRIVE_IBS_VOLTAGE: 14.336
   response: 612F1056258533800
 - expected_values:
