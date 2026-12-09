@@ -1,0 +1,11 @@
+command_id: 6F1.612.224650|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_4650: 79.5
+  response: 612F104624650AA
+- expected_values:
+    EDRIVE_4650: 81
+  response: 612F104624650AC
+- expected_values:
+    EDRIVE_4650: 81.75
+  response: 612F104624650AD

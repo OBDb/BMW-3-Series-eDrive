@@ -1,0 +1,11 @@
+command_id: 6F1.612.225822|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_OIL_TEMP_V2: 78
+  response: 612F1046258228A
+- expected_values:
+    EDRIVE_OIL_TEMP_V2: 86
+  response: 612F10462582292
+- expected_values:
+    EDRIVE_OIL_TEMP_V2: 87
+  response: 612F10462582293

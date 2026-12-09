@@ -1,0 +1,17 @@
+command_id: 6F1.612.225896|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_EGT_BEHIND_CAT: -0.05
+  response: 612F1056258960AAB
+- expected_values:
+    EDRIVE_EGT_BEHIND_CAT: 437.85
+  response: 612F1056258961BC6
+- expected_values:
+    EDRIVE_EGT_BEHIND_CAT: 442.85
+  response: 612F1056258961BF8
+- expected_values:
+    EDRIVE_EGT_BEHIND_CAT: 444.25
+  response: 612F1056258961C06
+- expected_values:
+    EDRIVE_EGT_BEHIND_CAT: 467.65
+  response: 612F1056258961CF0
