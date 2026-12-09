@@ -1,0 +1,26 @@
+command_id: 6F1.612.224A21|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_COOLANT_FILT: 87.85
+  response: 612F105624A210E1A
+- expected_values:
+    EDRIVE_COOLANT_FILT: 88.15
+  response: 612F105624A210E1D
+- expected_values:
+    EDRIVE_COOLANT_FILT: 88.55
+  response: 612F105624A210E21
+- expected_values:
+    EDRIVE_COOLANT_FILT: 89.35
+  response: 612F105624A210E29
+- expected_values:
+    EDRIVE_COOLANT_FILT: 91.25
+  response: 612F105624A210E3C
+- expected_values:
+    EDRIVE_COOLANT_FILT: 92.25
+  response: 612F105624A210E46
+- expected_values:
+    EDRIVE_COOLANT_FILT: 93.05
+  response: 612F105624A210E4E
+- expected_values:
+    EDRIVE_COOLANT_FILT: 143.25
+  response: 612F105624A211044

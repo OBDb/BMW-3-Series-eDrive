@@ -1,0 +1,26 @@
+command_id: 6F1.612.2259D4|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 63.49219
+  response: 612F1056259D43815
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 65.78906
+  response: 612F1056259D43877
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 66.09375
+  response: 612F1056259D43884
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 66.49219
+  response: 612F1056259D43895
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 66.60938
+  response: 612F1056259D4389A
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 66.79688
+  response: 612F1056259D438A2
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 70.28906
+  response: 612F1056259D43937
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 70.6875
+  response: 612F1056259D43948

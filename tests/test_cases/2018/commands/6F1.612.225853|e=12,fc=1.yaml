@@ -1,0 +1,29 @@
+command_id: 6F1.612.225853|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.282
+  response: 612F10562585337CA
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.285
+  response: 612F10562585337CD
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.294
+  response: 612F10562585337D6
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.336
+  response: 612F1056258533800
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.356
+  response: 612F1056258533814
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.359
+  response: 612F1056258533817
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.36
+  response: 612F1056258533818
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.362
+  response: 612F105625853381A
+- expected_values:
+    EDRIVE_IBS_VOLTAGE: 14.39
+  response: 612F1056258533836

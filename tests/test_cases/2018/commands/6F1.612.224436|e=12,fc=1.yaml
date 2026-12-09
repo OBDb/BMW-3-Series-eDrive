@@ -1,0 +1,26 @@
+command_id: 6F1.612.224436|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_4436: 495
+  response: 612F10562443601EF
+- expected_values:
+    EDRIVE_4436: 496
+  response: 612F10562443601F0
+- expected_values:
+    EDRIVE_4436: 1032
+  response: 612F1056244360408
+- expected_values:
+    EDRIVE_4436: 1037
+  response: 612F105624436040D
+- expected_values:
+    EDRIVE_4436: 1043
+  response: 612F1056244360413
+- expected_values:
+    EDRIVE_4436: 1044
+  response: 612F1056244360414
+- expected_values:
+    EDRIVE_4436: 2639
+  response: 612F1056244360A4F
+- expected_values:
+    EDRIVE_4436: 3704
+  response: 612F1056244360E78

@@ -1,0 +1,20 @@
+command_id: 6F1.612.225640|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 0.96851
+  response: 612F1056256400F7F
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 0.98779
+  response: 612F1056256400FCE
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 1.09229
+  response: 612F105625640117A
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 1.17627
+  response: 612F10562564012D2
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 1.45825
+  response: 612F1056256401755
+- expected_values:
+    EDRIVE_LAMBDA_PROBE: 2
+  response: 612F105625640FFFF

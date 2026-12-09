@@ -1,0 +1,29 @@
+command_id: 6F1.612.225805|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_ECT_DME: 87.55
+  response: 612F1056258050E17
+- expected_values:
+    EDRIVE_ECT_DME: 88.05
+  response: 612F1056258050E1C
+- expected_values:
+    EDRIVE_ECT_DME: 88.15
+  response: 612F1056258050E1D
+- expected_values:
+    EDRIVE_ECT_DME: 89.35
+  response: 612F1056258050E29
+- expected_values:
+    EDRIVE_ECT_DME: 91.05
+  response: 612F1056258050E3A
+- expected_values:
+    EDRIVE_ECT_DME: 91.85
+  response: 612F1056258050E42
+- expected_values:
+    EDRIVE_ECT_DME: 93.15
+  response: 612F1056258050E4F
+- expected_values:
+    EDRIVE_ECT_DME: 93.35
+  response: 612F1056258050E51
+- expected_values:
+    EDRIVE_ECT_DME: 143.25
+  response: 612F1056258051044
