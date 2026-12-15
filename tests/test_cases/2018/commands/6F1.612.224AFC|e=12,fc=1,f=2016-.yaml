@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AFC|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_AAT_20_29_DEGREES: 72.2168
+  response: 612F105624AFCB8E0

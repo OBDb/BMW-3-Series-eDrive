@@ -1,0 +1,8 @@
+command_id: 6F1.612.224AD5|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_FUEL_T: 24.75
+  response: 612F104624AD561
+- expected_values:
+    EDRIVE_FUEL_T: 25.5
+  response: 612F104624AD562

@@ -1,0 +1,23 @@
+command_id: 6F1.612.22573A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.94922
+  response: 612F10562573ACD0D
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.92188
+  response: 612F10562573ACD14
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.91016
+  response: 612F10562573ACD17
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.88672
+  response: 612F10562573ACD1D
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.875
+  response: 612F10562573ACD20
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.85938
+  response: 612F10562573ACD24
+- expected_values:
+    EDRIVE_TGT_INT_MANIFOLD_P: -50.84766
+  response: 612F10562573ACD27

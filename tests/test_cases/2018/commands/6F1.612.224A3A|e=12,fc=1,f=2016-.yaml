@@ -1,0 +1,7 @@
+command_id: 6F1.612.224A3A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_NORM_KNOCK_CTRL_4: 0.02441
+  response: |-
+    612F11007624A3A0005
+    612F1210000FFFFFFFF

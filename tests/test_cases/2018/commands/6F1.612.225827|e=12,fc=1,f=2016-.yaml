@@ -1,0 +1,11 @@
+command_id: 6F1.612.225827|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_DUTY_LAMBDA_PROBE: 0
+  response: 612F1056258270000
+- expected_values:
+    EDRIVE_DUTY_LAMBDA_PROBE: 2.005
+  response: 612F1056258270291
+- expected_values:
+    EDRIVE_DUTY_LAMBDA_PROBE: 2.03552
+  response: 612F105625827029B

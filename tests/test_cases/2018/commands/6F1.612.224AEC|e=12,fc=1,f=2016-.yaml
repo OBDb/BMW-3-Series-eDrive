@@ -1,0 +1,5 @@
+command_id: 6F1.612.224AEC|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ENG_T_98_112_DEGREES: 89.62402
+  response: 612F105624AECE570

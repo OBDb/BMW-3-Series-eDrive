@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DD|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_BOOST_P_RAW: 102.375
+  response: 612F1056258DD3330
+- expected_values:
+    EDRIVE_BOOST_P_RAW: 102.80469
+  response: 612F1056258DD3367
+- expected_values:
+    EDRIVE_BOOST_P_RAW: 103.23438
+  response: 612F1056258DD339E

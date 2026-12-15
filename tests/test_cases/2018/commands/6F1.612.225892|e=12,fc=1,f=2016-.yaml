@@ -1,0 +1,14 @@
+command_id: 6F1.612.225892|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_P_DIFF_AMBIENT_BRAKE: 55.09766
+  response: 612F1056258923719
+- expected_values:
+    EDRIVE_P_DIFF_AMBIENT_BRAKE: 57.89844
+  response: 612F10562589239E6
+- expected_values:
+    EDRIVE_P_DIFF_AMBIENT_BRAKE: 70
+  response: 612F1056258924600
+- expected_values:
+    EDRIVE_P_DIFF_AMBIENT_BRAKE: 74.19922
+  response: 612F1056258924A33

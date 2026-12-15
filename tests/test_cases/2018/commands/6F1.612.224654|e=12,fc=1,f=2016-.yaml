@@ -1,0 +1,11 @@
+command_id: 6F1.612.224654|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_RAW_ELEC_WASTEGATE: 0.89355
+  response: 612F1056246540393
+- expected_values:
+    EDRIVE_RAW_ELEC_WASTEGATE: 0.99609
+  response: 612F10562465403FC
+- expected_values:
+    EDRIVE_RAW_ELEC_WASTEGATE: 1.00391
+  response: 612F1056246540404

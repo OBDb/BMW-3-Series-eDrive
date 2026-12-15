@@ -1,0 +1,8 @@
+command_id: 6F1.612.225981|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_V_CONV_CURRENT: 23
+  response: 612F10462598117
+- expected_values:
+    EDRIVE_V_CONV_CURRENT: 55
+  response: 612F10462598137
