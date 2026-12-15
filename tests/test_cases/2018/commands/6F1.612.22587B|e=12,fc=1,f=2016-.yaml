@@ -1,0 +1,5 @@
+command_id: 6F1.612.22587B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_VARIABLE_VLV_TIM_MOTOR: -4.30908
+  response: 612F10562587BFD3E

@@ -1,0 +1,29 @@
+command_id: 6F1.612.22582B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 0.6546
+  response: 612F10562582B01AD
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 0.8194
+  response: 612F10562582B0219
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 0.98267
+  response: 612F10562582B0284
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 1.14594
+  response: 612F10562582B02EF
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 1.31073
+  response: 612F10562582B035B
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 1.80206
+  response: 612F10562582B049D
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 6.39191
+  response: 612F10562582B105D
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 7.04803
+  response: 612F10562582B120B
+- expected_values:
+    EDRIVE_TQ_CONS_CONV_VIA_CAN: 9.66949
+  response: 612F10562582B18C1

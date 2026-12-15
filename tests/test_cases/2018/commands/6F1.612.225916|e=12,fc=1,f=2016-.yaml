@@ -1,0 +1,11 @@
+command_id: 6F1.612.225916|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_REL_ST_CHG_LOW_V_BAT: 97
+  response: 612F104625916C2
+- expected_values:
+    EDRIVE_REL_ST_CHG_LOW_V_BAT: 97.5
+  response: 612F104625916C3
+- expected_values:
+    EDRIVE_REL_ST_CHG_LOW_V_BAT: 98
+  response: 612F104625916C4

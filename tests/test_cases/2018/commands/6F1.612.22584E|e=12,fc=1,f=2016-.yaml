@@ -1,0 +1,8 @@
+command_id: 6F1.612.22584E|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_V_THROTTLE_VLV_1: 1.62842
+  response: 612F10562584E0536
+- expected_values:
+    EDRIVE_V_THROTTLE_VLV_1: 1.64795
+  response: 612F10562584E0546

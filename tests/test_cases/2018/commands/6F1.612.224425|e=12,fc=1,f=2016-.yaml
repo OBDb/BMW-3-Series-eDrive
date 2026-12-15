@@ -1,0 +1,8 @@
+command_id: 6F1.612.224425|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_OIL_T_SUMP: 22
+  response: 612F10562442500DC
+- expected_values:
+    EDRIVE_OIL_T_SUMP: 23
+  response: 612F10562442500E6

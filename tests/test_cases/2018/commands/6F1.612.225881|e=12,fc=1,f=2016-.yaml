@@ -1,0 +1,14 @@
+command_id: 6F1.612.225881|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ACT_GEAR: 1
+  response: 612F10462588101
+- expected_values:
+    EDRIVE_ACT_GEAR: 2
+  response: 612F10462588102
+- expected_values:
+    EDRIVE_ACT_GEAR: 3
+  response: 612F10462588103
+- expected_values:
+    EDRIVE_ACT_GEAR: 4
+  response: 612F10462588104

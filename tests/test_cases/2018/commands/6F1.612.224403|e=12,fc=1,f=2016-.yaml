@@ -1,0 +1,7 @@
+command_id: 6F1.612.224403|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_FUEL_CONS_SINCE_LAST: 303.33655
+  response: |-
+    612F110076244030025
+    612F121EAC5FFFFFFFF

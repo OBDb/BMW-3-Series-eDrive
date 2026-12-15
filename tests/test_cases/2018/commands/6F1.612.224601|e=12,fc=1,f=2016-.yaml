@@ -1,0 +1,29 @@
+command_id: 6F1.612.224601|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.1723
+  response: 612F105624601481F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.19672
+  response: 612F105624601482F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.22113
+  response: 612F105624601483F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.36761
+  response: 612F105624601489F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.39203
+  response: 612F10562460148AF
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.41644
+  response: 612F10562460148BF
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.56293
+  response: 612F105624601491F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.58734
+  response: 612F105624601492F
+- expected_values:
+    EDRIVE_TGT_THROTTLE_VLV_ANG: 28.61176
+  response: 612F105624601493F

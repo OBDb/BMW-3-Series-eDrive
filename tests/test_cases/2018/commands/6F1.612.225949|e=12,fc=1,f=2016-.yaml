@@ -1,0 +1,29 @@
+command_id: 6F1.612.225949|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 9
+  response: 612F10462594912
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 9.5
+  response: 612F10462594913
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 10
+  response: 612F10462594914
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 10.5
+  response: 612F10462594915
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 11
+  response: 612F10462594916
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 11.5
+  response: 612F10462594917
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 12
+  response: 612F10462594918
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 12.5
+  response: 612F10462594919
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL_LEFT: 15.5
+  response: 612F1046259491F

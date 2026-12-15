@@ -1,0 +1,8 @@
+command_id: 6F1.612.225852|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_BATSENS_BAT_POWER: -5.62
+  response: 612F10562585225F7
+- expected_values:
+    EDRIVE_BATSENS_BAT_POWER: -0.18
+  response: 612F1056258522707

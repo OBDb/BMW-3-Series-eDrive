@@ -1,0 +1,29 @@
+command_id: 6F1.612.22583A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_IAT_START: 20.25
+  response: 612F10462583A5B
+- expected_values:
+    EDRIVE_IAT_START: 21
+  response: 612F10462583A5C
+- expected_values:
+    EDRIVE_IAT_START: 21.75
+  response: 612F10462583A5D
+- expected_values:
+    EDRIVE_IAT_START: 22.5
+  response: 612F10462583A5E
+- expected_values:
+    EDRIVE_IAT_START: 23.25
+  response: 612F10462583A5F
+- expected_values:
+    EDRIVE_IAT_START: 24
+  response: 612F10462583A60
+- expected_values:
+    EDRIVE_IAT_START: 24.75
+  response: 612F10462583A61
+- expected_values:
+    EDRIVE_IAT_START: 25.5
+  response: 612F10462583A62
+- expected_values:
+    EDRIVE_IAT_START: 26.25
+  response: 612F10462583A63

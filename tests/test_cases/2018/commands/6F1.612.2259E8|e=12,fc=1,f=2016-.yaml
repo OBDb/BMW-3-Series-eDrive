@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259E8|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_MEDIUM_V_RAIL_P_SENS: 0.61584
+  response: 612F1056259E807E2
+- expected_values:
+    EDRIVE_MEDIUM_V_RAIL_P_SENS: 0.62439
+  response: 612F1056259E807FE
+- expected_values:
+    EDRIVE_MEDIUM_V_RAIL_P_SENS: 0.625
+  response: 612F1056259E80800

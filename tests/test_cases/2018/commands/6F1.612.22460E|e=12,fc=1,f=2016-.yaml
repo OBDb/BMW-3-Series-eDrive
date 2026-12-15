@@ -1,0 +1,11 @@
+command_id: 6F1.612.22460E|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_DIST_STARTING: 64.468
+  response: 612F10562460EA09D
+- expected_values:
+    EDRIVE_DIST_STARTING: 64.852
+  response: 612F10562460EA0FD
+- expected_values:
+    EDRIVE_DIST_STARTING: 64.876
+  response: 612F10562460EA103

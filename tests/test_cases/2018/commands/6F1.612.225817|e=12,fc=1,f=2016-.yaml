@@ -1,0 +1,26 @@
+command_id: 6F1.612.225817|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B14
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B19
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B1E
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B23
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B28
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B37
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B46
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B55

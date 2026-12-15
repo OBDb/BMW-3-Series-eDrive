@@ -1,0 +1,5 @@
+command_id: 6F1.612.22583D|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_OP_HOURS_CNT: 121014
+  response: 612F10562583D4EC9
