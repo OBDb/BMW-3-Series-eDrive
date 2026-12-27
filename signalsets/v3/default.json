@@ -196,7 +196,7 @@
   "signals": [
     {"id": "EDRIVE_MASS_FLOW_THROUGH_1", "path": "Engine", "fmt": { "len": 16, "max": 2047, "div": 32, "unit": "kilogramsPerHour" }, "name": "Mass flow through throttle valve, bank 1"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4300"}, "freq": 1, "filter": { "to": 2016 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "dbg": true, "cmd": {"22": "4300"}, "freq": 1, "filter": { "to": 2016 },
   "signals": [
     {"id": "EDRIVE_ET_8", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 3, "div": 4, "add": -48, "unit": "celsius" }, "name": "Engine temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
@@ -236,7 +236,7 @@
   "signals": [
     {"id": "EDRIVE_EOT_DME", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4408"}, "freq": 5, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4408"}, "freq": 5, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_EOT_DME_K", "path": "Engine", "fmt": { "len": 16, "max": 6280, "min": -273.15, "div": 10, "add": -273.15, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
@@ -292,7 +292,7 @@
   "signals": [
     {"id": "EDRIVE_OIL_TEMP_8", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine data 4506, raw"}
   ]},
-{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4506"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "612", "eax": "12", "fcm1": true, "cmd": {"22": "4506"}, "freq": 1, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_OIL_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Engine data 4506, raw"}
   ]},
@@ -1753,7 +1753,7 @@
     {"id": "EDRIVE_TP_SET_FL_F30",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                         "name": "Front left tire pressure, set point"},
     {"id": "EDRIVE_TPMS_BAT_FL_F30", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                         "name": "Front left tire sensor battery life, months"}
   ]},
-{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC98"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC98"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_TPMS_POS_FL", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                "unit": "scalar"     }, "name": "Front left tire sensor position",             "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
     {"id": "EDRIVE_TP_FL",       "path": "Tires", "fmt": {"bix": 40,  "len": 16, "max": 6.3,   "div": 1000, "nullmax": 6.3, "unit": "bars"       }, "name": "Front left tire pressure",                    "suggestedMetric": "frontLeftTirePressure"},
@@ -1769,7 +1769,7 @@
     {"id": "EDRIVE_TP_SET_FR_F30",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                          "name": "Front right tire pressure, set point"},
     {"id": "EDRIVE_TPMS_BAT_FR_F30", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                          "name": "Front right tire sensor battery life, months"}
   ]},
-{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC99"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC99"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_TPMS_POS_FR", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                "unit": "scalar"     }, "name": "Front right tire sensor position",             "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
     {"id": "EDRIVE_TP_FR",       "path": "Tires", "fmt": {"bix": 40,  "len": 16, "max": 6.3,   "div": 1000, "nullmax": 6.3, "unit": "bars"       }, "name": "Front right tire pressure",                    "suggestedMetric": "frontRightTirePressure"},
@@ -1785,7 +1785,7 @@
     {"id": "EDRIVE_TP_SET_RL_F30",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                        "name": "Rear left tire pressure, set point"},
     {"id": "EDRIVE_TPMS_BAT_RL_F30", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                        "name": "Rear left tire sensor battery life, months"}
   ]},
-{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC9A"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC9A"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_TPMS_POS_RL", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                "unit": "scalar"     }, "name": "Rear left tire sensor position",             "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
     {"id": "EDRIVE_TP_RL",       "path": "Tires", "fmt": {"bix": 40,  "len": 16, "max": 6.3,   "div": 1000, "nullmax": 6.3, "unit": "bars"       }, "name": "Rear left tire pressure",                    "suggestedMetric": "rearLeftTirePressure"},
@@ -1801,7 +1801,7 @@
     {"id": "EDRIVE_TP_SET_RR_F30",   "path": "Tires", "fmt": {"bix": 64,  "len": 16, "blsb": true, "max": 32.76, "min": -32.76, "div": 1000,               "sign": true,                   "unit": "bars"   },                                         "name": "Rear right tire pressure, set point"},
     {"id": "EDRIVE_TPMS_BAT_RR_F30", "path": "Tires", "fmt": {"bix": 120, "len": 16, "blsb": true, "max": 65535,                                                                           "unit": "scalar" },                                         "name": "Rear right tire sensor battery life, months"}
   ]},
-{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC9B"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "years": [2020], "from": 2022 },
+{ "hdr": "6F1", "rax": "629", "eax": "29", "fcm1": true, "cmd": {"22": "DC9B"}, "freq": 15, "filter": { "from": 2019 }, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "EDRIVE_TPMS_POS_RR", "path": "Tires", "fmt": {"bix": 32,  "len": 8,  "max": 255,                                "unit": "scalar"     }, "name": "Rear right tire sensor position",             "description": "0 front left, 1 front right, 2 rear left, 3 rear right"},
     {"id": "EDRIVE_TP_RR",       "path": "Tires", "fmt": {"bix": 40,  "len": 16, "max": 6.3,   "div": 1000, "nullmax": 6.3, "unit": "bars"       }, "name": "Rear right tire pressure",                    "suggestedMetric": "rearRightTirePressure"},
