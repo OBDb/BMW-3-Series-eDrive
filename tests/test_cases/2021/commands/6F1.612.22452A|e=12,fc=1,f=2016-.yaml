@@ -9,21 +9,3 @@ test_cases:
 - expected_values:
     EDRIVE_TGT_EXH_SPREAD: 104.6
   response: 612F10562452A0416
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 109.5
-  response: 612F10562452A0447
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 110
-  response: 612F10562452A044C
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 110.4
-  response: 612F10562452A0450
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 113.5
-  response: 612F10562452A046F
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 117.5
-  response: 612F10562452A0497
-- expected_values:
-    EDRIVE_TGT_EXH_SPREAD: 120
-  response: 612F10562452A04B0

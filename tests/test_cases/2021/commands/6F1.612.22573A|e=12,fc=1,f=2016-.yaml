@@ -4,27 +4,6 @@ test_cases:
     EDRIVE_TGT_INT_MANIFOLD_P: 0
   response: 612F10562573A0000
 - expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 5
-  response: 612F10562573A0500
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 6.08594
-  response: 612F10562573A0616
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 6.67188
-  response: 612F10562573A06AC
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 6.79688
-  response: 612F10562573A06CC
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 7.94922
-  response: 612F10562573A07F3
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 8.23438
-  response: 612F10562573A083C
-- expected_values:
-    EDRIVE_TGT_INT_MANIFOLD_P: 9.34766
-  response: 612F10562573A0959
-- expected_values:
     EDRIVE_TGT_INT_MANIFOLD_P: 9.98438
   response: 612F10562573A09FC
 - expected_values:

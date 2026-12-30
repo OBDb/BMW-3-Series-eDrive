@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EDRIVE_BOOST_P_RAW: 112.09375
   response: 612F1056258DD380C
+- expected_values:
+    EDRIVE_BOOST_P_RAW: 115.96875
+  response: 612F1056258DD39FC

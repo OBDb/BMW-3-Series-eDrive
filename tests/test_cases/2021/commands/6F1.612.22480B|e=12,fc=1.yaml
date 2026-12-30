@@ -16,6 +16,9 @@ test_cases:
     EDRIVE_PEDAL_POS: 19.20166
   response: 612F10562480B0625
 - expected_values:
+    EDRIVE_PEDAL_POS: 24.8291
+  response: 612F10562480B07F2
+- expected_values:
     EDRIVE_PEDAL_POS: 40.89355
   response: 612F10562480B0D16
 - expected_values:

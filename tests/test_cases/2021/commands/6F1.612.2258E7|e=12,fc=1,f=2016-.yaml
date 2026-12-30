@@ -1,8 +1,8 @@
 command_id: 6F1.612.2258E7|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    EDRIVE_FILTERED_SPARK_3: 1.208
-  response: 612F1056258E704B8
+    EDRIVE_FILTERED_SPARK_3: 0.72
+  response: 612F1056258E702D0
 - expected_values:
     EDRIVE_FILTERED_SPARK_3: 1.799
   response: 612F1056258E70707

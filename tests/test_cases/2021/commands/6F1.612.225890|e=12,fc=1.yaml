@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_COOLANT_OUTLET: 12.75
   response: 612F10462589051
 - expected_values:
-    EDRIVE_COOLANT_OUTLET: 57.75
-  response: 612F1046258908D
+    EDRIVE_COOLANT_OUTLET: 69
+  response: 612F1046258909C

@@ -14,6 +14,9 @@ test_cases:
   response: 612F1056258820D72
 - expected_values:
     EDRIVE_ENG_STARTING_T: -37.5
+  response: 612F1056258820E1D
+- expected_values:
+    EDRIVE_ENG_STARTING_T: -37.5
   response: 612F1056258820E6F
 - expected_values:
     EDRIVE_ENG_STARTING_T: -37.5

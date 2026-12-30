@@ -5,3 +5,8 @@ test_cases:
   response: |-
     612F110076259BE0000
     612F1210000FFFFFFFF
+- expected_values:
+    EDRIVE_EXH_CAM_ANGULAR: -1.01074
+  response: |-
+    612F110076259BEFFFF
+    612F121FFD2FFFFFFFF

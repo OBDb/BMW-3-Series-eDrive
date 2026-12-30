@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     EDRIVE_ACT_SPD: 0
   response: 612F10462594F00
+- expected_values:
+    EDRIVE_ACT_SPD: 340
+  response: 612F10462594F11
+- expected_values:
+    EDRIVE_ACT_SPD: 600
+  response: 612F10462594F1E

@@ -4,5 +4,8 @@ test_cases:
     EDRIVE_INT_MANIFOLD_P_DIFF: 0
   response: 612F1056257380000
 - expected_values:
+    EDRIVE_INT_MANIFOLD_P_DIFF: 0.64844
+  response: 612F10562573800A6
+- expected_values:
     EDRIVE_INT_MANIFOLD_P_DIFF: 0.78125
   response: 612F10562573800C8

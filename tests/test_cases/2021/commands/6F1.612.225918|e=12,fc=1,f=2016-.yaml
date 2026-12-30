@@ -22,5 +22,11 @@ test_cases:
     EDRIVE_UTILIZATION_V_CONV: 20
   response: 612F10462591828
 - expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 21
+  response: 612F1046259182A
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 21.5
+  response: 612F1046259182B
+- expected_values:
     EDRIVE_UTILIZATION_V_CONV: 24
   response: 612F10462591830

@@ -7,5 +7,5 @@ test_cases:
     EDRIVE_RPM_HIRES: 1405
   response: 612F10562592A0AFA
 - expected_values:
-    EDRIVE_RPM_HIRES: 1874
-  response: 612F10562592A0EA4
+    EDRIVE_RPM_HIRES: 3262
+  response: 612F10562592A197C

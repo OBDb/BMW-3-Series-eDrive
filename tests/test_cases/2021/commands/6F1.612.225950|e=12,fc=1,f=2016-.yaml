@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     EDRIVE_ACT_POWER_CONS: 0
   response: 612F10462595037
+- expected_values:
+    EDRIVE_ACT_POWER_CONS: 1
+  response: 612F10462595038
+- expected_values:
+    EDRIVE_ACT_POWER_CONS: 7
+  response: 612F1046259503E

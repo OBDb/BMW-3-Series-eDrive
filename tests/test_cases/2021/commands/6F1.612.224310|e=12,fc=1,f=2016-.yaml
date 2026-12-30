@@ -4,6 +4,9 @@ test_cases:
     EDRIVE_TGT_ECT: 0
   response: 612F1056243100000
 - expected_values:
+    EDRIVE_TGT_ECT: 96.4
+  response: 612F10562431025A8
+- expected_values:
     EDRIVE_TGT_ECT: 105
   response: 612F1056243102904
 - expected_values:

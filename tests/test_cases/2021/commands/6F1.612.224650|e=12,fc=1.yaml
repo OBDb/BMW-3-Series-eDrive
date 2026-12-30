@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_4650: 13.5
   response: 612F10462465052
 - expected_values:
-    EDRIVE_4650: 36.75
-  response: 612F10462465071
+    EDRIVE_4650: 58.5
+  response: 612F1046246508E

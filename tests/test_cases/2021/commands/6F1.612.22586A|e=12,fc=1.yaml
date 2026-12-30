@@ -10,6 +10,9 @@ test_cases:
     EDRIVE_BATTERY_V: 12.7
   response: 612F10562586A027B
 - expected_values:
+    EDRIVE_BATTERY_V: 14.72
+  response: 612F10562586A02E0
+- expected_values:
     EDRIVE_BATTERY_V: 14.74
   response: 612F10562586A02E1
 - expected_values:

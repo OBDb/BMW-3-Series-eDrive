@@ -16,5 +16,11 @@ test_cases:
     EDRIVE_VEH_LONGITUDINAL: 1.519
   response: 612F10462481107
 - expected_values:
+    EDRIVE_VEH_LONGITUDINAL: -1.519
+  response: 612F104624811F9
+- expected_values:
     EDRIVE_VEH_LONGITUDINAL: -0.651
   response: 612F104624811FD
+- expected_values:
+    EDRIVE_VEH_LONGITUDINAL: -0.434
+  response: 612F104624811FE
