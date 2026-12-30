@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258DA|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_COORDINATED_TQ: 0
+  response: 612F1056258DA0000
+- expected_values:
+    EDRIVE_COORDINATED_TQ: 6.22711
+  response: 612F1056258DA0FF1
+- expected_values:
+    EDRIVE_COORDINATED_TQ: 25.99487
+  response: 612F1056258DA428C

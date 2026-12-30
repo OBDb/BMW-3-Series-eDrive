@@ -1,0 +1,11 @@
+command_id: 6F1.612.2259D4|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 15.60938
+  response: 612F1056259D4301A
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 26.60156
+  response: 612F1056259D431EF
+- expected_values:
+    EDRIVE_IAT_PRE_THROTTLE: 34.19531
+  response: 612F1056259D43333

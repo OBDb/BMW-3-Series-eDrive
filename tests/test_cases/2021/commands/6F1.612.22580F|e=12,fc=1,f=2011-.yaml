@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_IAT_DME: 10.5
   response: 612F10462580F4E
 - expected_values:
-    EDRIVE_IAT_DME: 12
-  response: 612F10462580F50
+    EDRIVE_IAT_DME: 36.75
+  response: 612F10462580F71

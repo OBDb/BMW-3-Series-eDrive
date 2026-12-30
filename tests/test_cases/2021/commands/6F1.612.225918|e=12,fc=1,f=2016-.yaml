@@ -1,0 +1,26 @@
+command_id: 6F1.612.225918|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 0
+  response: 612F10462591800
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 7.5
+  response: 612F1046259180F
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 17.5
+  response: 612F10462591823
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 18
+  response: 612F10462591824
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 18.5
+  response: 612F10462591825
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 19.5
+  response: 612F10462591827
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 20
+  response: 612F10462591828
+- expected_values:
+    EDRIVE_UTILIZATION_V_CONV: 24
+  response: 612F10462591830

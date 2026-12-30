@@ -1,0 +1,22 @@
+command_id: 6F1.612.225885|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_KNOCK_V_CYL_2: 0
+  response: |-
+    612F110076258850000
+    612F121EF31FFFFFFFF
+- expected_values:
+    EDRIVE_KNOCK_V_CYL_2: 7.6295109483482109e-05
+  response: |-
+    612F110076258850001
+    612F121026BFFFFFFFF
+- expected_values:
+    EDRIVE_KNOCK_V_CYL_2: 7.6295109483482109e-05
+  response: |-
+    612F110076258850001
+    612F121CD1FFFFFFFFF
+- expected_values:
+    EDRIVE_KNOCK_V_CYL_2: 0.00038
+  response: |-
+    612F110076258850005
+    612F1210000FFFFFFFF

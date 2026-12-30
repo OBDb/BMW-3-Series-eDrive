@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581D|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TGT_ANG_EXH_CAM: 0
+  response: 612F10562581D0000
+- expected_values:
+    EDRIVE_TGT_ANG_EXH_CAM: 9.60156
+  response: 612F10562581D04CD
+- expected_values:
+    EDRIVE_TGT_ANG_EXH_CAM: 20.39844
+  response: 612F10562581D0A33

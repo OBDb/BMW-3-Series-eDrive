@@ -1,0 +1,12 @@
+command_id: 6F1.612.2257A4|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TOT_NUM_STARTS_LAST: 20705
+  response: |-
+    612F110076257A40000
+    612F12150E1FFFFFFFF
+- expected_values:
+    EDRIVE_TOT_NUM_STARTS_LAST: 20706
+  response: |-
+    612F110076257A40000
+    612F12150E2FFFFFFFF

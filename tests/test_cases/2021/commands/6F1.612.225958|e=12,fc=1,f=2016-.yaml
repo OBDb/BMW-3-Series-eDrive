@@ -1,0 +1,14 @@
+command_id: 6F1.612.225958|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_CYL_HEAD_T_RAW: 13.46
+  response: 612F1056259580B32
+- expected_values:
+    EDRIVE_CYL_HEAD_T_RAW: 59.46
+  response: 612F1056259580CFE
+- expected_values:
+    EDRIVE_CYL_HEAD_T_RAW: 87.76
+  response: 612F1056259580E19
+- expected_values:
+    EDRIVE_CYL_HEAD_T_RAW: 115.56
+  response: 612F1056259580F2F

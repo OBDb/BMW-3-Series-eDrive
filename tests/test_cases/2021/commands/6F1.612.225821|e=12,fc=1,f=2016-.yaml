@@ -1,0 +1,8 @@
+command_id: 6F1.612.225821|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_CTRL_UNIT_T: 23.25
+  response: 612F1046258215F
+- expected_values:
+    EDRIVE_CTRL_UNIT_T: 33
+  response: 612F1046258216C

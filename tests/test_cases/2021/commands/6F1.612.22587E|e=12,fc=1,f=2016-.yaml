@@ -1,0 +1,11 @@
+command_id: 6F1.612.22587E|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ENG_T_REFERENCE: -39.75
+  response: 612F10562587E0B2A
+- expected_values:
+    EDRIVE_ENG_T_REFERENCE: -39.75
+  response: 612F10562587E0BF5
+- expected_values:
+    EDRIVE_ENG_T_REFERENCE: -38.25
+  response: 612F10562587E0D03

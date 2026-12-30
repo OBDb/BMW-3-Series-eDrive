@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258A2|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ACT_VVT_ECCENTRIC: 18.7
+  response: 612F1056258A200BB
+- expected_values:
+    EDRIVE_ACT_VVT_ECCENTRIC: 26.4
+  response: 612F1056258A20108
+- expected_values:
+    EDRIVE_ACT_VVT_ECCENTRIC: 254.6
+  response: 612F1056258A209F2

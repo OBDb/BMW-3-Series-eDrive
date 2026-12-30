@@ -1,0 +1,29 @@
+command_id: 6F1.612.2258DE|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.08398
+  response: 612F1056258DE00DE
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.08887
+  response: 612F1056258DE00DF
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.09375
+  response: 612F1056258DE00E0
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.10352
+  response: 612F1056258DE00E2
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.1084
+  response: 612F1056258DE00E3
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.12305
+  response: 612F1056258DE00E6
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.12793
+  response: 612F1056258DE00E7
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.14258
+  response: 612F1056258DE00EA
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.21094
+  response: 612F1056258DE00F8

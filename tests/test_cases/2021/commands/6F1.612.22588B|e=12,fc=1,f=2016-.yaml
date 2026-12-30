@@ -1,0 +1,11 @@
+command_id: 6F1.612.22588B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TIME_SINCE_ENG: 0
+  response: 612F10562588B0000
+- expected_values:
+    EDRIVE_TIME_SINCE_ENG: 186.83
+  response: 612F10562588B48FB
+- expected_values:
+    EDRIVE_TIME_SINCE_ENG: 306.52
+  response: 612F10562588B77BC

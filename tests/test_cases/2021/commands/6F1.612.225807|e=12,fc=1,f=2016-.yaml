@@ -1,0 +1,11 @@
+command_id: 6F1.612.225807|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_LAMBDA_CTRL_ADPT_1: 1.00003
+  response: 612F1056258078000
+- expected_values:
+    EDRIVE_LAMBDA_CTRL_ADPT_1: 1.01657
+  response: 612F105625807821E
+- expected_values:
+    EDRIVE_LAMBDA_CTRL_ADPT_1: 1.03616
+  response: 612F10562580784A0

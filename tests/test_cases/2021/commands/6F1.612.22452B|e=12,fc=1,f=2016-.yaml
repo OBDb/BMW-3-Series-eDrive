@@ -1,0 +1,32 @@
+command_id: 6F1.612.22452B|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 56.7
+  response: 612F10562452B0237
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 72.8
+  response: 612F10562452B02D8
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 98.3
+  response: 612F10562452B03D7
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 99.1
+  response: 612F10562452B03DF
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 106.6
+  response: 612F10562452B042A
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 110.8
+  response: 612F10562452B0454
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 112.7
+  response: 612F10562452B0467
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 119.1
+  response: 612F10562452B04A7
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 120
+  response: 612F10562452B04B0
+- expected_values:
+    EDRIVE_TGT_INT_SPREAD: 122.5
+  response: 612F10562452B04C9

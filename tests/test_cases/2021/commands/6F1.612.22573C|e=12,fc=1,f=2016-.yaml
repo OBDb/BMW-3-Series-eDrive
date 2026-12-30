@@ -1,0 +1,14 @@
+command_id: 6F1.612.22573C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_P_DIFF_BEFORE: 0
+  response: 612F10562573C0000
+- expected_values:
+    EDRIVE_P_DIFF_BEFORE: -1.67969
+  response: 612F10562573CFF29
+- expected_values:
+    EDRIVE_P_DIFF_BEFORE: -0.75781
+  response: 612F10562573CFF9F
+- expected_values:
+    EDRIVE_P_DIFF_BEFORE: -0.14844
+  response: 612F10562573CFFED
