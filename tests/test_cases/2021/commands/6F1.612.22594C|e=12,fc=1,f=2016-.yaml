@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_FUEL_T_SENS_MODEL_OR: -39.75
   response: 612F10562594C0B32
 - expected_values:
-    EDRIVE_FUEL_T_SENS_MODEL_OR: -39.75
-  response: 612F10562594C0BD0
+    EDRIVE_FUEL_T_SENS_MODEL_OR: -38.25
+  response: 612F10562594C0DFB
 - expected_values:
     EDRIVE_FUEL_T_SENS_MODEL_OR: -37.5
   response: 612F10562594C0E02

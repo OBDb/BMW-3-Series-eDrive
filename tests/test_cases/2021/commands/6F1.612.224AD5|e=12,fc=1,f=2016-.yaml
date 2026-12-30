@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_FUEL_T: 12.75
   response: 612F104624AD551
 - expected_values:
-    EDRIVE_FUEL_T: 66
-  response: 612F104624AD598
+    EDRIVE_FUEL_T: 83.25
+  response: 612F104624AD5AF

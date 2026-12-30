@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_TGT_ANG_EXH_CAM: 0
   response: 612F10562581D0000
 - expected_values:
-    EDRIVE_TGT_ANG_EXH_CAM: 9.60156
-  response: 612F10562581D04CD
+    EDRIVE_TGT_ANG_EXH_CAM: 11.82031
+  response: 612F10562581D05E9
 - expected_values:
     EDRIVE_TGT_ANG_EXH_CAM: 20.39844
   response: 612F10562581D0A33

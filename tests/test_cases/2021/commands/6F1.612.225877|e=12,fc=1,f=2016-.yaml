@@ -4,11 +4,17 @@ test_cases:
     EDRIVE_VARIABLE_VLV_TIM: 0
   response: 612F1056258770000
 - expected_values:
+    EDRIVE_VARIABLE_VLV_TIM: 30
+  response: 612F105625877001E
+- expected_values:
     EDRIVE_VARIABLE_VLV_TIM: 60
   response: 612F105625877003C
 - expected_values:
     EDRIVE_VARIABLE_VLV_TIM: 90
   response: 612F105625877005A
+- expected_values:
+    EDRIVE_VARIABLE_VLV_TIM: 120
+  response: 612F1056258770078
 - expected_values:
     EDRIVE_VARIABLE_VLV_TIM: 210
   response: 612F10562587700D2

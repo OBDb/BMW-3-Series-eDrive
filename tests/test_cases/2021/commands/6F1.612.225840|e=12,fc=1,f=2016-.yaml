@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EDRIVE_THROTTLE_ANG: 1.23444
   response: 612F1056258400329
+- expected_values:
+    EDRIVE_THROTTLE_ANG: 1.25275
+  response: 612F1056258400335

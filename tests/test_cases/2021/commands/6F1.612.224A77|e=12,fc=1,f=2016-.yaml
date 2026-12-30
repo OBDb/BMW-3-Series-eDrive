@@ -4,6 +4,9 @@ test_cases:
     EDRIVE_OUTPUT_DUTY_TANK: 0
   response: 612F105624A770000
 - expected_values:
+    EDRIVE_OUTPUT_DUTY_TANK: 7.43866
+  response: 612F105624A77130B
+- expected_values:
     EDRIVE_OUTPUT_DUTY_TANK: 8.30536
   response: 612F105624A771543
 - expected_values:
@@ -21,6 +24,9 @@ test_cases:
 - expected_values:
     EDRIVE_OUTPUT_DUTY_TANK: 74.13788
   response: 612F105624A77BDCB
+- expected_values:
+    EDRIVE_OUTPUT_DUTY_TANK: 76.44348
+  response: 612F105624A77C3B2
 - expected_values:
     EDRIVE_OUTPUT_DUTY_TANK: 86.72638
   response: 612F105624A77DE05

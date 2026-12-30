@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EDRIVE_EMISSIONS_RELATED_0_1000: 814
   response: 612F1056258DC032E
+- expected_values:
+    EDRIVE_EMISSIONS_RELATED_0_1000: 1132
+  response: 612F1056258DC046C

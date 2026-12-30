@@ -10,6 +10,9 @@ test_cases:
     EDRIVE_LAMBDA_SETPOINT: 0.9939
   response: 612F1056258160FE7
 - expected_values:
+    EDRIVE_LAMBDA_SETPOINT: 0.99976
+  response: 612F1056258160FFF
+- expected_values:
     EDRIVE_LAMBDA_SETPOINT: 1
   response: 612F1056258161000
 - expected_values:

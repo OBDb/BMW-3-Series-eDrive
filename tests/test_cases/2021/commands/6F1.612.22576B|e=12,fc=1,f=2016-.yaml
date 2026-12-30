@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     EDRIVE_RAW_POS_LO_MECH_STOP: 1.43164
   response: 612F10562576B05BA
+- expected_values:
+    EDRIVE_RAW_POS_LO_MECH_STOP: 1.46191
+  response: 612F10562576B05D9

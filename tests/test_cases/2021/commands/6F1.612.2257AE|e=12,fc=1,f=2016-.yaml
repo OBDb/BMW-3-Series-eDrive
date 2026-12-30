@@ -4,5 +4,8 @@ test_cases:
     EDRIVE_TGT_SPD_ELEC_FAN: 0
   response: 612F1056257AE0000
 - expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 0.39062
+  response: 612F1056257AE0100
+- expected_values:
     EDRIVE_TGT_SPD_ELEC_FAN: 3.51562
   response: 612F1056257AE0900

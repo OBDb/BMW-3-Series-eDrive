@@ -4,6 +4,9 @@ test_cases:
     EDRIVE_ACT_GEAR: 0
   response: 612F10462588100
 - expected_values:
+    EDRIVE_ACT_GEAR: 1
+  response: 612F10462588101
+- expected_values:
     EDRIVE_ACT_GEAR: 2
   response: 612F10462588102
 - expected_values:

@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     EDRIVE_ACT_T: 18
   response: 612F10462595249
+- expected_values:
+    EDRIVE_ACT_T: 22
+  response: 612F1046259524D
+- expected_values:
+    EDRIVE_ACT_T: 23
+  response: 612F1046259524E
+- expected_values:
+    EDRIVE_ACT_T: 26
+  response: 612F10462595251

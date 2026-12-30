@@ -19,7 +19,7 @@ test_cases:
     EDRIVE_NORM_KNOCK_CTRL_2: 0.00488
   response: |-
     612F11007624A380001
-    612F1213C7EFFFFFFFF
+    612F121DDEFFFFFFFFF
 - expected_values:
     EDRIVE_NORM_KNOCK_CTRL_2: 0.00488
   response: |-

@@ -7,5 +7,5 @@ test_cases:
     EDRIVE_CLU_MOTOR_TQ_ACT: 121
   response: 612F10562589100F2
 - expected_values:
-    EDRIVE_CLU_MOTOR_TQ_ACT: -21
-  response: 612F105625891FFD6
+    EDRIVE_CLU_MOTOR_TQ_ACT: -38
+  response: 612F105625891FFB4

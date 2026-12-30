@@ -7,5 +7,5 @@ test_cases:
     EDRIVE_4436: 103.2
   response: 612F1056244360408
 - expected_values:
-    EDRIVE_4436: 242.3
-  response: 612F1056244360977
+    EDRIVE_4436: 550.1
+  response: 612F105624436157D

@@ -7,26 +7,5 @@ test_cases:
     EDRIVE_MASS_FLOW_TANK: 0.09102
   response: 612F10562584D00E9
 - expected_values:
-    EDRIVE_MASS_FLOW_TANK: 0.11523
-  response: 612F10562584D0127
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 0.12148
-  response: 612F10562584D0137
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 0.7207
-  response: 612F10562584D0735
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 1.30781
-  response: 612F10562584D0D14
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 1.79023
-  response: 612F10562584D11E7
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 2.9168
-  response: 612F10562584D1D2B
-- expected_values:
     EDRIVE_MASS_FLOW_TANK: 3.4
   response: 612F10562584D2200
-- expected_values:
-    EDRIVE_MASS_FLOW_TANK: 3.43516
-  response: 612F10562584D225A

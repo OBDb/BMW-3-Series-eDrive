@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EDRIVE_OIL_P_REGULATOR_I: -0.00784
   response: 612F105624422FEFF
+- expected_values:
+    EDRIVE_OIL_P_REGULATOR_I: -0.00729
+  response: 612F105624422FF11
