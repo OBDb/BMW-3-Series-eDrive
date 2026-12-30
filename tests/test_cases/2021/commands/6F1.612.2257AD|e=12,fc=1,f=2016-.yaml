@@ -1,0 +1,11 @@
+command_id: 6F1.612.2257AD|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_AIR_MASS_FLOW_AIR: 0
+  response: 612F1056257AD0000
+- expected_values:
+    EDRIVE_AIR_MASS_FLOW_AIR: 4.75
+  response: 612F1056257AD0098
+- expected_values:
+    EDRIVE_AIR_MASS_FLOW_AIR: 24.1875
+  response: 612F1056257AD0306

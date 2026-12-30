@@ -1,0 +1,17 @@
+command_id: 6F1.612.22594A|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL: 21.5
+  response: 612F10462594A2B
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL: 22
+  response: 612F10462594A2C
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL: 22.5
+  response: 612F10462594A2D
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL: 23
+  response: 612F10462594A2E
+- expected_values:
+    EDRIVE_FUEL_TANK_LEVEL: 24
+  response: 612F10462594A30

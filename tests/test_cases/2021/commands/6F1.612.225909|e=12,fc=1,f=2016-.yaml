@@ -1,0 +1,20 @@
+command_id: 6F1.612.225909|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 12.3
+  response: 612F1046259097B
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 12.4
+  response: 612F1046259097C
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 14.2
+  response: 612F1046259098E
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 14.4
+  response: 612F10462590990
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 14.5
+  response: 612F10462590991
+- expected_values:
+    EDRIVE_MIN_FROZEN_SUP_V: 14.6
+  response: 612F10462590992

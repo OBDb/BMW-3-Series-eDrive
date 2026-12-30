@@ -1,0 +1,26 @@
+command_id: 6F1.612.225823|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 6
+  response: 612F1056258230006
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 19
+  response: 612F1056258230013
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 21
+  response: 612F1056258230015
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 37
+  response: 612F1056258230025
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 70
+  response: 612F1056258230046
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 117
+  response: 612F1056258230075
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 231
+  response: 612F10562582300E7
+- expected_values:
+    EDRIVE_SHUTDOWN_TIME: 65535
+  response: 612F105625823FFFF

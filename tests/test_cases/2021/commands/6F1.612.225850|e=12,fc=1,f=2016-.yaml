@@ -1,0 +1,14 @@
+command_id: 6F1.612.225850|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ECT_SENS_SIG_V: 14.19434
+  response: 612F1056258500B5B
+- expected_values:
+    EDRIVE_ECT_SENS_SIG_V: 22.30957
+  response: 612F10562585011D9
+- expected_values:
+    EDRIVE_ECT_SENS_SIG_V: 62.52441
+  response: 612F1056258503205
+- expected_values:
+    EDRIVE_ECT_SENS_SIG_V: 96.65039
+  response: 612F1056258504D52

@@ -1,0 +1,11 @@
+command_id: 6F1.612.22480D|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_ROAD_SLOPE: -4
+  response: 612F10562480D04B0
+- expected_values:
+    EDRIVE_ROAD_SLOPE: -0.2
+  response: 612F10562480D04FC
+- expected_values:
+    EDRIVE_ROAD_SLOPE: 0.05
+  response: 612F10562480D0501

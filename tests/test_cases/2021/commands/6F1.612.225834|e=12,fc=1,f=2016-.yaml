@@ -1,0 +1,20 @@
+command_id: 6F1.612.225834|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.38672
+  response: 612F1056258346463
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.40625
+  response: 612F1056258346468
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.42578
+  response: 612F105625834646D
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.44531
+  response: 612F1056258346472
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.46484
+  response: 612F1056258346477
+- expected_values:
+    EDRIVE_AMBIENT_P_SENS: 100.48438
+  response: 612F105625834647C

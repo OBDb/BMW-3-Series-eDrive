@@ -1,0 +1,11 @@
+command_id: 6F1.612.22581C|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_EXH_VLV_CLOSING_ANG: 0
+  response: 612F10562581C0000
+- expected_values:
+    EDRIVE_EXH_VLV_CLOSING_ANG: 11.82812
+  response: 612F10562581C05EA
+- expected_values:
+    EDRIVE_EXH_VLV_CLOSING_ANG: 20.39844
+  response: 612F10562581C0A33

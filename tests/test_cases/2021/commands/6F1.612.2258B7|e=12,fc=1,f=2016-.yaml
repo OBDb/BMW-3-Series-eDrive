@@ -1,0 +1,11 @@
+command_id: 6F1.612.2258B7|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_CURRENT_BRAKE_P: 0
+  response: 612F1046258B700
+- expected_values:
+    EDRIVE_CURRENT_BRAKE_P: 0.3
+  response: 612F1046258B703
+- expected_values:
+    EDRIVE_CURRENT_BRAKE_P: 0.6
+  response: 612F1046258B706

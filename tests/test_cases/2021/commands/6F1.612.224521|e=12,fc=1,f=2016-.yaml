@@ -1,0 +1,32 @@
+command_id: 6F1.612.224521|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 0
+  response: 612F1056245210000
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 0.9
+  response: 612F1056245210009
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 1
+  response: 612F105624521000A
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 1.2
+  response: 612F105624521000C
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 1.4
+  response: 612F105624521000E
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 1.9
+  response: 612F1056245210013
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 2
+  response: 612F1056245210014
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 2.5
+  response: 612F1056245210019
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 3
+  response: 612F105624521001E
+- expected_values:
+    EDRIVE_FUEL_MASS_FLOW: 7.1
+  response: 612F1056245210047

@@ -1,0 +1,23 @@
+command_id: 6F1.612.22480B|e=12,fc=1
+test_cases:
+- expected_values:
+    EDRIVE_PEDAL_POS: 0
+  response: 612F10562480B0000
+- expected_values:
+    EDRIVE_PEDAL_POS: 1.97754
+  response: 612F10562480B00A2
+- expected_values:
+    EDRIVE_PEDAL_POS: 2.97852
+  response: 612F10562480B00F4
+- expected_values:
+    EDRIVE_PEDAL_POS: 18.87207
+  response: 612F10562480B060A
+- expected_values:
+    EDRIVE_PEDAL_POS: 19.20166
+  response: 612F10562480B0625
+- expected_values:
+    EDRIVE_PEDAL_POS: 40.89355
+  response: 612F10562480B0D16
+- expected_values:
+    EDRIVE_PEDAL_POS: 43.54248
+  response: 612F10562480B0DEF

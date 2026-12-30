@@ -1,0 +1,14 @@
+command_id: 6F1.612.2257CA|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_INT_MANIFOLD_P_P: 89.50781
+  response: 612F1056257CA5982
+- expected_values:
+    EDRIVE_INT_MANIFOLD_P_P: 91.98438
+  response: 612F1056257CA5BFC
+- expected_values:
+    EDRIVE_INT_MANIFOLD_P_P: 94.10156
+  response: 612F1056257CA5E1A
+- expected_values:
+    EDRIVE_INT_MANIFOLD_P_P: 101.91406
+  response: 612F1056257CA65EA

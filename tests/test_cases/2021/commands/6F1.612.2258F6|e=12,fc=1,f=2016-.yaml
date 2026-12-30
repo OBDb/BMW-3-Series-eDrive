@@ -1,0 +1,17 @@
+command_id: 6F1.612.2258F6|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_TGT_V_VVT_POS: 0.3
+  response: 612F1056258F60180
+- expected_values:
+    EDRIVE_TGT_V_VVT_POS: 0.7
+  response: 612F1056258F60380
+- expected_values:
+    EDRIVE_TGT_V_VVT_POS: 0.9
+  response: 612F1056258F60480
+- expected_values:
+    EDRIVE_TGT_V_VVT_POS: -3.45156
+  response: 612F1056258F6EEBE
+- expected_values:
+    EDRIVE_TGT_V_VVT_POS: -2.19375
+  response: 612F1056258F6F508

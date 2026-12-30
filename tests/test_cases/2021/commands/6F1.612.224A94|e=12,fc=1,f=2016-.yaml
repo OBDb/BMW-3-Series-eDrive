@@ -1,0 +1,23 @@
+command_id: 6F1.612.224A94|e=12,fc=1,f=2016-
+test_cases:
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 0
+  response: 612F105624A940000
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 1.20312
+  response: 612F105624A94009A
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 4.79688
+  response: 612F105624A940266
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 5.20312
+  response: 612F105624A94029A
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 14.79688
+  response: 612F105624A940766
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 20
+  response: 612F105624A940A00
+- expected_values:
+    EDRIVE_SAVED_EXH_CAM_TGT: 20.39844
+  response: 612F105624A940A33
