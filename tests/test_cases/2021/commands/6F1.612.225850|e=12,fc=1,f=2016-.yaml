@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_ECT_SENS_SIG_V: 14.19434
   response: 612F1056258500B5B
 - expected_values:
-    EDRIVE_ECT_SENS_SIG_V: 22.30957
-  response: 612F10562585011D9
+    EDRIVE_ECT_SENS_SIG_V: 21.23535
+  response: 612F10562585010FD
 - expected_values:
     EDRIVE_ECT_SENS_SIG_V: 62.52441
   response: 612F1056258503205

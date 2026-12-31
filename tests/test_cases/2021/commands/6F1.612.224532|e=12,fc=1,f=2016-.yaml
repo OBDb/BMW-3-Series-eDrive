@@ -7,6 +7,9 @@ test_cases:
     EDRIVE_INJ_MODE_CYL_3: 1
   response: 612F10462453201
 - expected_values:
+    EDRIVE_INJ_MODE_CYL_3: 4
+  response: 612F10462453204
+- expected_values:
     EDRIVE_INJ_MODE_CYL_3: 6
   response: 612F10462453206
 - expected_values:

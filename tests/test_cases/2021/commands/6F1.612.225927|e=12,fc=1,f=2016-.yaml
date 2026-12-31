@@ -7,8 +7,17 @@ test_cases:
     EDRIVE_ELEC_WASTEGATE_POS: 0.39062
   response: 612F10462592701
 - expected_values:
+    EDRIVE_ELEC_WASTEGATE_POS: 0.78125
+  response: 612F10462592702
+- expected_values:
+    EDRIVE_ELEC_WASTEGATE_POS: 8.20312
+  response: 612F10462592715
+- expected_values:
     EDRIVE_ELEC_WASTEGATE_POS: 16.01562
   response: 612F10462592729
+- expected_values:
+    EDRIVE_ELEC_WASTEGATE_POS: 16.79688
+  response: 612F1046259272B
 - expected_values:
     EDRIVE_ELEC_WASTEGATE_POS: 23.82812
   response: 612F1046259273D

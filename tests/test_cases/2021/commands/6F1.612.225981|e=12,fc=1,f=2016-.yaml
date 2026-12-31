@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_V_CONV_CURRENT: 0
   response: 612F10462598100
 - expected_values:
-    EDRIVE_V_CONV_CURRENT: 49
-  response: 612F10462598131
+    EDRIVE_V_CONV_CURRENT: 62
+  response: 612F1046259813E

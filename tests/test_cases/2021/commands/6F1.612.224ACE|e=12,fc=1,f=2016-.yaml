@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EDRIVE_AIR_DAMPER_TGT_POS_DEGREES: 0
   response: 612F105624ACE0013
+- expected_values:
+    EDRIVE_AIR_DAMPER_TGT_POS_DEGREES: 0
+  response: 612F105624ACE00C7

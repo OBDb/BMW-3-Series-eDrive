@@ -4,11 +4,8 @@ test_cases:
     EDRIVE_COOLANT_FILT: 12.85
   response: 612F105624A210B2C
 - expected_values:
-    EDRIVE_COOLANT_FILT: 61.85
-  response: 612F105624A210D16
-- expected_values:
     EDRIVE_COOLANT_FILT: 82.35
   response: 612F105624A210DE3
 - expected_values:
-    EDRIVE_COOLANT_FILT: 88.25
-  response: 612F105624A210E1E
+    EDRIVE_COOLANT_FILT: 86.05
+  response: 612F105624A210E08

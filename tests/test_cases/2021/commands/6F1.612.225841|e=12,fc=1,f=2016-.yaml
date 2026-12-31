@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EDRIVE_T_CTRL_UNIT: 0.01953
   response: 612F1056258410101
+- expected_values:
+    EDRIVE_T_CTRL_UNIT: 0.03906
+  response: 612F105625841025C

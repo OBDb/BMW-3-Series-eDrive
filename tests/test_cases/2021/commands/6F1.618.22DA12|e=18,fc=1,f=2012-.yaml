@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_ATF_TEMP: 8
   response: 618F10562DA120038
 - expected_values:
-    EDRIVE_ATF_TEMP: 88
-  response: 618F10562DA120088
+    EDRIVE_ATF_TEMP: 92
+  response: 618F10562DA12008C

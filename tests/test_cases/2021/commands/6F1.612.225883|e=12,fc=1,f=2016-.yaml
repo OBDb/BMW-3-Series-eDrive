@@ -19,7 +19,7 @@ test_cases:
     EDRIVE_KNOCK_V_CYL_1: 7.6295109483482109e-05
   response: |-
     612F110076258830001
-    612F121F2B8FFFFFFFF
+    612F121F1C0FFFFFFFF
 - expected_values:
     EDRIVE_KNOCK_V_CYL_1: 0.00038
   response: |-

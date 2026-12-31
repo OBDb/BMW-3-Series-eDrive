@@ -15,3 +15,8 @@ test_cases:
   response: |-
     612F110076257A40000
     612F12150E6FFFFFFFF
+- expected_values:
+    EDRIVE_TOT_NUM_STARTS_LAST: 20711
+  response: |-
+    612F110076257A40000
+    612F12150E7FFFFFFFF

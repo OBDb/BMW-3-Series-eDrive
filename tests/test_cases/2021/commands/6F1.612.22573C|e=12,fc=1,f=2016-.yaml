@@ -4,20 +4,8 @@ test_cases:
     EDRIVE_P_DIFF_BEFORE: 0
   response: 612F10562573C0000
 - expected_values:
-    EDRIVE_P_DIFF_BEFORE: 5.66406
-  response: 612F10562573C02D5
-- expected_values:
-    EDRIVE_P_DIFF_BEFORE: 14.24219
-  response: 612F10562573C071F
-- expected_values:
-    EDRIVE_P_DIFF_BEFORE: 14.57812
-  response: 612F10562573C074A
-- expected_values:
     EDRIVE_P_DIFF_BEFORE: -1.67969
   response: 612F10562573CFF29
 - expected_values:
-    EDRIVE_P_DIFF_BEFORE: -0.75781
-  response: 612F10562573CFF9F
-- expected_values:
-    EDRIVE_P_DIFF_BEFORE: -0.14844
-  response: 612F10562573CFFED
+    EDRIVE_P_DIFF_BEFORE: -0.09375
+  response: 612F10562573CFFF4

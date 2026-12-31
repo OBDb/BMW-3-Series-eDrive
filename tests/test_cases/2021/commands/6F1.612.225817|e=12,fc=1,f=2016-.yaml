@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     EDRIVE_AAT_12: -39.75
   response: 612F1056258170B37
+- expected_values:
+    EDRIVE_AAT_12: -39.75
+  response: 612F1056258170B3C

@@ -4,5 +4,5 @@ test_cases:
     EDRIVE_CTRL_UNIT_T: 23.25
   response: 612F1046258215F
 - expected_values:
-    EDRIVE_CTRL_UNIT_T: 42.75
-  response: 612F10462582179
+    EDRIVE_CTRL_UNIT_T: 69
+  response: 612F1046258219C

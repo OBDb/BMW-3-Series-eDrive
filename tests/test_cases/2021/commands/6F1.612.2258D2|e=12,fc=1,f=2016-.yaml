@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     EDRIVE_DAMPER_TGT_DEGREES: 0
   response: 612F1056258D20000
+- expected_values:
+    EDRIVE_DAMPER_TGT_DEGREES: 0
+  response: 612F1056258D20013
+- expected_values:
+    EDRIVE_DAMPER_TGT_DEGREES: 0
+  response: 612F1056258D200C7

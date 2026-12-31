@@ -7,8 +7,5 @@ test_cases:
     EDRIVE_CYL_HEAD_T_RAW: 59.46
   response: 612F1056259580CFE
 - expected_values:
-    EDRIVE_CYL_HEAD_T_RAW: 87.76
-  response: 612F1056259580E19
-- expected_values:
-    EDRIVE_CYL_HEAD_T_RAW: 115.56
-  response: 612F1056259580F2F
+    EDRIVE_CYL_HEAD_T_RAW: 111.96
+  response: 612F1056259580F0B

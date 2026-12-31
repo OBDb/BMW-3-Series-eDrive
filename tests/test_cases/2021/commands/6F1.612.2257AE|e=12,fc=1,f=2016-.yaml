@@ -9,3 +9,24 @@ test_cases:
 - expected_values:
     EDRIVE_TGT_SPD_ELEC_FAN: 3.51562
   response: 612F1056257AE0900
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 4.29688
+  response: 612F1056257AE0B00
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 5.46875
+  response: 612F1056257AE0E00
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 5.85938
+  response: 612F1056257AE0F00
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 7.8125
+  response: 612F1056257AE1400
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 16.40625
+  response: 612F1056257AE2A00
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 17.96875
+  response: 612F1056257AE2E00
+- expected_values:
+    EDRIVE_TGT_SPD_ELEC_FAN: 24.21875
+  response: 612F1056257AE3E00

@@ -4,26 +4,8 @@ test_cases:
     EDRIVE_VSS_AXLE_OR_CENTER: 0
   response: 612F1056259EB0000
 - expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 3.85938
-  response: 612F1056259EB01EE
-- expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 8.57812
-  response: 612F1056259EB044A
-- expected_values:
     EDRIVE_VSS_AXLE_OR_CENTER: 27.90625
   response: 612F1056259EB0DF4
 - expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 44.95312
-  response: 612F1056259EB167A
-- expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 48.32812
-  response: 612F1056259EB182A
-- expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 50.92188
-  response: 612F1056259EB1976
-- expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 66.375
-  response: 612F1056259EB2130
-- expected_values:
-    EDRIVE_VSS_AXLE_OR_CENTER: 71.73438
-  response: 612F1056259EB23DE
+    EDRIVE_VSS_AXLE_OR_CENTER: 137.5
+  response: 612F1056259EB44C0

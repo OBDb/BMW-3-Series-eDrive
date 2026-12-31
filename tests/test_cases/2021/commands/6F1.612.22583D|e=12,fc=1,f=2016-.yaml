@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     EDRIVE_OP_HOURS_CNT: 23814
   response: 612F10562583D0F81
+- expected_values:
+    EDRIVE_OP_HOURS_CNT: 23826
+  response: 612F10562583D0F83

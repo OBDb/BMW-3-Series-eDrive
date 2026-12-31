@@ -10,6 +10,9 @@ test_cases:
     EDRIVE_TGT_V_VVT_POS: 0.9
   response: 612F1056258F60480
 - expected_values:
+    EDRIVE_TGT_V_VVT_POS: -5.38359
+  response: 612F1056258F6E515
+- expected_values:
     EDRIVE_TGT_V_VVT_POS: -3.45156
   response: 612F1056258F6EEBE
 - expected_values:

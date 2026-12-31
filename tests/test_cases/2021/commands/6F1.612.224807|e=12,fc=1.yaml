@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_RPM: 0
   response: 612F1056248070000
 - expected_values:
-    EDRIVE_RPM: 2536
-  response: 612F10562480713D0
+    EDRIVE_RPM: 1910
+  response: 612F1056248070EEC
 - expected_values:
     EDRIVE_RPM: 3366.5
   response: 612F1056248071A4D
