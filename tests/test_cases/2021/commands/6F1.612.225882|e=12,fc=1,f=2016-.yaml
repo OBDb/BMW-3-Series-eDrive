@@ -4,23 +4,8 @@ test_cases:
     EDRIVE_ENG_STARTING_T: -39.75
   response: 612F1056258820B2C
 - expected_values:
-    EDRIVE_ENG_STARTING_T: -39.75
-  response: 612F1056258820B2D
-- expected_values:
-    EDRIVE_ENG_STARTING_T: -38.25
-  response: 612F1056258820D6F
-- expected_values:
-    EDRIVE_ENG_STARTING_T: -38.25
-  response: 612F1056258820D72
-- expected_values:
     EDRIVE_ENG_STARTING_T: -37.5
-  response: 612F1056258820E1D
-- expected_values:
-    EDRIVE_ENG_STARTING_T: -37.5
-  response: 612F1056258820E6F
-- expected_values:
-    EDRIVE_ENG_STARTING_T: -37.5
-  response: 612F1056258820EA0
+  response: 612F1056258820E10
 - expected_values:
     EDRIVE_ENG_STARTING_T: -37.5
   response: 612F1056258820EB4

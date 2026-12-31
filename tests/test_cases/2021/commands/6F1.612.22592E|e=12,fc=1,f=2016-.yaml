@@ -4,8 +4,14 @@ test_cases:
     EDRIVE_ENG_STOP_POS: 307.50732
   response: 612F10562592E36AB
 - expected_values:
+    EDRIVE_ENG_STOP_POS: 355.49561
+  response: 612F10562592E3F33
+- expected_values:
     EDRIVE_ENG_STOP_POS: 499.50439
   response: 612F10562592E58CD
+- expected_values:
+    EDRIVE_ENG_STOP_POS: 661.50879
+  response: 612F10562592E759A
 - expected_values:
     EDRIVE_ENG_STOP_POS: 691.50146
   response: 612F10562592E7AEF

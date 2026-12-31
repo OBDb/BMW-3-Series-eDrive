@@ -1,14 +1,11 @@
 command_id: 6F1.612.2257C1|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    EDRIVE_BOOST_P_SENS: 160.6625
-  response: 612F1056257C13235
+    EDRIVE_BOOST_P_SENS: 160.075
+  response: 612F1056257C13206
 - expected_values:
     EDRIVE_BOOST_P_SENS: 162.7125
   response: 612F1056257C132D9
 - expected_values:
-    EDRIVE_BOOST_P_SENS: 166.6125
-  response: 612F1056257C13411
-- expected_values:
-    EDRIVE_BOOST_P_SENS: 179.7
-  response: 612F1056257C13828
+    EDRIVE_BOOST_P_SENS: 280.3
+  response: 612F1056257C15798

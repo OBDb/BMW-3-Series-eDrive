@@ -1,8 +1,8 @@
 command_id: 6F1.612.2257D0|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    EDRIVE_FILTERED_P_DIFF: 4.55469
-  response: 612F1056257D0048E
+    EDRIVE_FILTERED_P_DIFF: 4.4375
+  response: 612F1056257D00470
 - expected_values:
     EDRIVE_FILTERED_P_DIFF: 9.92578
   response: 612F1056257D009ED

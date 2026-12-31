@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_TGT_INT_SPREAD: 56.7
   response: 612F10562452B0237
 - expected_values:
-    EDRIVE_TGT_INT_SPREAD: 99.1
-  response: 612F10562452B03DF
+    EDRIVE_TGT_INT_SPREAD: 100.7
+  response: 612F10562452B03EF
 - expected_values:
     EDRIVE_TGT_INT_SPREAD: 106.6
   response: 612F10562452B042A

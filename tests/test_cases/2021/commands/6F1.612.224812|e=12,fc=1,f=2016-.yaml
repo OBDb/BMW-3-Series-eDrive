@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EDRIVE_VEH_LATERAL_ACCEL: 1.18125
   response: 612F10562481202F4
+- expected_values:
+    EDRIVE_VEH_LATERAL_ACCEL: -0.26094
+  response: 612F105624812FF59

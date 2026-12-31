@@ -1,20 +1,11 @@
 command_id: 6F1.612.224A2D|e=12,fc=1,f=2011-
 test_cases:
 - expected_values:
-    EDRIVE_MAP: 93.44531
-  response: 612F105624A2D2EB9
+    EDRIVE_MAP: 88.88281
+  response: 612F105624A2D2C71
 - expected_values:
-    EDRIVE_MAP: 94.84375
-  response: 612F105624A2D2F6C
+    EDRIVE_MAP: 102.23438
+  response: 612F105624A2D331E
 - expected_values:
-    EDRIVE_MAP: 95.23438
-  response: 612F105624A2D2F9E
-- expected_values:
-    EDRIVE_MAP: 100.53906
-  response: 612F105624A2D3245
-- expected_values:
-    EDRIVE_MAP: 101.13281
-  response: 612F105624A2D3291
-- expected_values:
-    EDRIVE_MAP: 101.15625
-  response: 612F105624A2D3294
+    EDRIVE_MAP: 107.82812
+  response: 612F105624A2D35EA

@@ -25,3 +25,8 @@ test_cases:
   response: |-
     630F1100A62DB57FFFF
     630F121F5AD000003FF
+- expected_values:
+    EDRIVE_B_MODE: 1
+  response: |-
+    630F1100A62DB57FFFF
+    630F121F6BEFFCE03FF

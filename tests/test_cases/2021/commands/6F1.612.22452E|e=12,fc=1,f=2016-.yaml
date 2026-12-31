@@ -1,11 +1,11 @@
 command_id: 6F1.612.22452E|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    EDRIVE_ACT_INT_SPREAD: 68.7
-  response: 612F10562452E02AF
+    EDRIVE_ACT_INT_SPREAD: 63.1
+  response: 612F10562452E0277
 - expected_values:
-    EDRIVE_ACT_INT_SPREAD: 99.8
-  response: 612F10562452E03E6
+    EDRIVE_ACT_INT_SPREAD: 100.5
+  response: 612F10562452E03ED
 - expected_values:
     EDRIVE_ACT_INT_SPREAD: 110.5
   response: 612F10562452E0451

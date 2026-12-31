@@ -1,11 +1,11 @@
 command_id: 6F1.612.22589E|e=12,fc=1,f=2016-
 test_cases:
 - expected_values:
-    EDRIVE_TGT_ECCENTRIC_ANG: 16.4
-  response: 612F10562589E00A4
+    EDRIVE_TGT_ECCENTRIC_ANG: 7
+  response: 612F10562589E0046
 - expected_values:
-    EDRIVE_TGT_ECCENTRIC_ANG: 27.3
-  response: 612F10562589E0111
+    EDRIVE_TGT_ECCENTRIC_ANG: 78
+  response: 612F10562589E030C
 - expected_values:
     EDRIVE_TGT_ECCENTRIC_ANG: 254
   response: 612F10562589E09EC

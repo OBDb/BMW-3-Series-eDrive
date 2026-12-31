@@ -7,6 +7,9 @@ test_cases:
     EDRIVE_TGT_IDLE_SPD: 400
   response: 612F1056248080640
 - expected_values:
+    EDRIVE_TGT_IDLE_SPD: 420
+  response: 612F1056248080690
+- expected_values:
     EDRIVE_TGT_IDLE_SPD: 475
   response: 612F105624808076C
 - expected_values:

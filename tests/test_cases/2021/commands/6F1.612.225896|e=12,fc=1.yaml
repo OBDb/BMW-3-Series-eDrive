@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_EGT_BEHIND_CAT: -40
   response: 612F1056258960000
 - expected_values:
-    EDRIVE_EGT_BEHIND_CAT: 493.05
-  response: 612F1056258961DEE
+    EDRIVE_EGT_BEHIND_CAT: 571.55
+  response: 612F10562589620FF
 - expected_values:
     EDRIVE_EGT_BEHIND_CAT: 720.05
   response: 612F10562589626CC

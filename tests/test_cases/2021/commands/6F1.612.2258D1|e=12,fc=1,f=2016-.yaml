@@ -5,7 +5,13 @@ test_cases:
   response: 612F1056258D10D89
 - expected_values:
     EDRIVE_ENG_T_SWITCHED_OFF: -37.5
+  response: 612F1056258D10E0F
+- expected_values:
+    EDRIVE_ENG_T_SWITCHED_OFF: -37.5
   response: 612F1056258D10E50
+- expected_values:
+    EDRIVE_ENG_T_SWITCHED_OFF: -37.5
+  response: 612F1056258D10E6E
 - expected_values:
     EDRIVE_ENG_T_SWITCHED_OFF: -37.5
   response: 612F1056258D10E79

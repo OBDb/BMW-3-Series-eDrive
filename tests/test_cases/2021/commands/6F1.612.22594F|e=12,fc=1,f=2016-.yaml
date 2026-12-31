@@ -4,8 +4,26 @@ test_cases:
     EDRIVE_ACT_SPD: 0
   response: 612F10462594F00
 - expected_values:
+    EDRIVE_ACT_SPD: 260
+  response: 612F10462594F0D
+- expected_values:
     EDRIVE_ACT_SPD: 340
   response: 612F10462594F11
 - expected_values:
     EDRIVE_ACT_SPD: 600
   response: 612F10462594F1E
+- expected_values:
+    EDRIVE_ACT_SPD: 680
+  response: 612F10462594F22
+- expected_values:
+    EDRIVE_ACT_SPD: 860
+  response: 612F10462594F2B
+- expected_values:
+    EDRIVE_ACT_SPD: 920
+  response: 612F10462594F2E
+- expected_values:
+    EDRIVE_ACT_SPD: 1060
+  response: 612F10462594F35
+- expected_values:
+    EDRIVE_ACT_SPD: 1140
+  response: 612F10462594F39

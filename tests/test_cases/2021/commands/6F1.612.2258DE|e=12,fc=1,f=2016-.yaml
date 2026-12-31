@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     EDRIVE_V_P_SENS_BEFORE: 1.24023
   response: 612F1056258DE00FE
+- expected_values:
+    EDRIVE_V_P_SENS_BEFORE: 1.28418
+  response: 612F1056258DE0107

@@ -4,5 +4,8 @@ test_cases:
     EDRIVE_DELTA_PROBE_OFFSET: -0.00308
   response: 612F1056258FBFF9B
 - expected_values:
+    EDRIVE_DELTA_PROBE_OFFSET: -0.00266
+  response: 612F1056258FBFFA9
+- expected_values:
     EDRIVE_DELTA_PROBE_OFFSET: -0.00146
   response: 612F1056258FBFFD0

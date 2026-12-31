@@ -4,6 +4,9 @@ test_cases:
     EDRIVE_RAW_POS_HI_MECH_STOP: 21.54102
   response: 612F10562576A562A
 - expected_values:
+    EDRIVE_RAW_POS_HI_MECH_STOP: 21.54492
+  response: 612F10562576A562E
+- expected_values:
     EDRIVE_RAW_POS_HI_MECH_STOP: 21.54688
   response: 612F10562576A5630
 - expected_values:

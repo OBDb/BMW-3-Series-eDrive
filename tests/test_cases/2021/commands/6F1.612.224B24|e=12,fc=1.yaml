@@ -4,5 +4,8 @@ test_cases:
     EDRIVE_MISFIRE_CNT_4B24: 0
   response: 612F105624B240000
 - expected_values:
+    EDRIVE_MISFIRE_CNT_4B24: 1
+  response: 612F105624B240001
+- expected_values:
     EDRIVE_MISFIRE_CNT_4B24: 2
   response: 612F105624B240002

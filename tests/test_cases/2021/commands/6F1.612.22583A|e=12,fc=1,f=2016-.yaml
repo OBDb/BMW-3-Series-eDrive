@@ -4,26 +4,5 @@ test_cases:
     EDRIVE_IAT_START: 15
   response: 612F10462583A54
 - expected_values:
-    EDRIVE_IAT_START: 18
-  response: 612F10462583A58
-- expected_values:
-    EDRIVE_IAT_START: 21
-  response: 612F10462583A5C
-- expected_values:
-    EDRIVE_IAT_START: 24.75
-  response: 612F10462583A61
-- expected_values:
-    EDRIVE_IAT_START: 25.5
-  response: 612F10462583A62
-- expected_values:
-    EDRIVE_IAT_START: 32.25
-  response: 612F10462583A6B
-- expected_values:
-    EDRIVE_IAT_START: 34.5
-  response: 612F10462583A6E
-- expected_values:
-    EDRIVE_IAT_START: 36.75
-  response: 612F10462583A71
-- expected_values:
-    EDRIVE_IAT_START: 59.25
-  response: 612F10462583A8F
+    EDRIVE_IAT_START: 69
+  response: 612F10462583A9C

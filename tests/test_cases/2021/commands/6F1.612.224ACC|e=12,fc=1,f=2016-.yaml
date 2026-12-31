@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     EDRIVE_AIR_DAMPER_TGT_POS: 10000
   response: 612F105624ACC2710
+- expected_values:
+    EDRIVE_AIR_DAMPER_TGT_POS: 10150
+  response: 612F105624ACC27A6
+- expected_values:
+    EDRIVE_AIR_DAMPER_TGT_POS: 11515
+  response: 612F105624ACC2CFB

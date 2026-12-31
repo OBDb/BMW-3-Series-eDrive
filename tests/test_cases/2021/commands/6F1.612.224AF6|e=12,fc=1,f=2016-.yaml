@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_GEARBOX_T_80_109: 0
   response: 612F105624AF60000
 - expected_values:
-    EDRIVE_GEARBOX_T_80_109: 38.73291
-  response: 612F105624AF66328
+    EDRIVE_GEARBOX_T_80_109: 38.71307
+  response: 612F105624AF6631B
 - expected_values:
     EDRIVE_GEARBOX_T_80_109: 38.76495
   response: 612F105624AF6633D

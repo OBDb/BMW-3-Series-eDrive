@@ -6,11 +6,6 @@ test_cases:
     612F11007624A370000
     612F121B708FFFFFFFF
 - expected_values:
-    EDRIVE_NORM_KNOCK_CTRL_1: 0
-  response: |-
-    612F11007624A370000
-    612F121E9B4FFFFFFFF
-- expected_values:
     EDRIVE_NORM_KNOCK_CTRL_1: 0.00488
   response: |-
     612F11007624A370001
@@ -20,6 +15,11 @@ test_cases:
   response: |-
     612F11007624A370001
     612F1218E33FFFFFFFF
+- expected_values:
+    EDRIVE_NORM_KNOCK_CTRL_1: 0.00488
+  response: |-
+    612F11007624A370001
+    612F121F1C0FFFFFFFF
 - expected_values:
     EDRIVE_NORM_KNOCK_CTRL_1: 0.02441
   response: |-

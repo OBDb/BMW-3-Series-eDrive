@@ -4,23 +4,8 @@ test_cases:
     EDRIVE_PEDAL_POS: 0
   response: 612F10562480B0000
 - expected_values:
-    EDRIVE_PEDAL_POS: 1.97754
-  response: 612F10562480B00A2
-- expected_values:
-    EDRIVE_PEDAL_POS: 2.97852
-  response: 612F10562480B00F4
-- expected_values:
-    EDRIVE_PEDAL_POS: 18.87207
-  response: 612F10562480B060A
-- expected_values:
-    EDRIVE_PEDAL_POS: 19.20166
-  response: 612F10562480B0625
-- expected_values:
-    EDRIVE_PEDAL_POS: 24.8291
-  response: 612F10562480B07F2
+    EDRIVE_PEDAL_POS: 31.11572
+  response: 612F10562480B09F5
 - expected_values:
     EDRIVE_PEDAL_POS: 40.89355
   response: 612F10562480B0D16
-- expected_values:
-    EDRIVE_PEDAL_POS: 43.54248
-  response: 612F10562480B0DEF

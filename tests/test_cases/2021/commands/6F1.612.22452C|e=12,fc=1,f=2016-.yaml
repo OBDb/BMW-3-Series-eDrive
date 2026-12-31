@@ -4,8 +4,8 @@ test_cases:
     EDRIVE_ACT_EXH_SPREAD: 79.9
   response: 612F10562452C031F
 - expected_values:
-    EDRIVE_ACT_EXH_SPREAD: 97
-  response: 612F10562452C03CA
+    EDRIVE_ACT_EXH_SPREAD: 99.8
+  response: 612F10562452C03E6
 - expected_values:
     EDRIVE_ACT_EXH_SPREAD: 103.7
   response: 612F10562452C040D

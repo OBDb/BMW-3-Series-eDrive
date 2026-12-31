@@ -4,5 +4,8 @@ test_cases:
     EDRIVE_SHUTDOWN_TIME_REL: 27
   response: 612F1056258A7001B
 - expected_values:
+    EDRIVE_SHUTDOWN_TIME_REL: 53
+  response: 612F1056258A70035
+- expected_values:
     EDRIVE_SHUTDOWN_TIME_REL: 2427
   response: 612F1056258A7097B
